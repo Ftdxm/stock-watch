@@ -1,0 +1,16 @@
+{
+  "US": ["TSLA", "ETHA", "HOOD", "BABA", "PDD", "COIN", "META", "TSM",
+         "GOOG", "NVDA", "ORCL", "QUBT", "COHR", "RGTI", "AXTI",
+         "AAPL", "AMD", "LITE"],
+  "HK": ["0700.HK", "1810.HK", "0388.HK", "0005.HK", "9888.HK",
+         "6166.HK", "0285.HK", "2513.HK", "3750.HK"],
+  "ETF": ["GLD", "COPX", "EWJ", "SPY", "QQQ"],
+  "user": {
+    "name": "Ftdxm",
+    "email": "luziqi95@outlook.com"
+  },
+  "github": {
+    "username": "Ftdxm",
+    "repo": "stock-watch"
+  }
+}

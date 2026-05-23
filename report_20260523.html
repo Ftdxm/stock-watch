@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock Watch — May 23, 2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', -apple-system, system-ui, sans-serif;
+    background: #0d1117; color: #e6edf3;
+    padding: 40px 20px; max-width: 1200px; margin: 0 auto;
+    line-height: 1.6;
+  }
+  h1 { font-size: 28px; font-weight: 700; color: #fff;
+        margin-bottom: 4px; }
+  .subtitle { color: #8b949e; font-size: 14px; margin-bottom: 30px; }
+  .date { color: #58a6ff; font-size: 14px; }
+
+  .nav {
+    display: flex; gap: 8px; flex-wrap: wrap;
+    margin-bottom: 30px; padding-bottom: 20px;
+    border-bottom: 1px solid #21262d;
+  }
+  .nav a {
+    color: #58a6ff; text-decoration: none;
+    padding: 6px 14px; border-radius: 20px;
+    border: 1px solid #30363d; font-size: 13px;
+    transition: all 0.2s;
+  }
+  .nav a:hover { background: #1f6feb22; border-color: #58a6ff; }
+
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px; font-weight: 600; color: #f0f6fc;
+    margin-bottom: 16px; padding-bottom: 8px;
+    border-bottom: 2px solid #21262d;
+    display: flex; align-items: center; gap: 10px;
+  }
+
+  .stock-card {
+    background: #161b22; border: 1px solid #30363d;
+    border-radius: 12px; padding: 16px 20px;
+    margin-bottom: 12px; transition: border-color 0.2s;
+  }
+  .stock-card:hover { border-color: #58a6ff22; }
+  .stock-header {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 8px;
+  }
+  .stock-ticker {
+    font-size: 16px; font-weight: 700; color: #f0f6fc;
+  }
+  .stock-name {
+    font-size: 13px; color: #8b949e;
+  }
+  .stock-price {
+    font-size: 18px; font-weight: 700; margin-left: auto;
+  }
+  .change-positive { color: #3fb950; }
+  .change-negative { color: #f85149; }
+  .change-neutral { color: #8b949e; }
+
+  .indicators {
+    display: flex; flex-wrap: wrap; gap: 6px;
+    margin-top: 8px;
+  }
+  .indicator {
+    padding: 3px 10px; border-radius: 6px;
+    font-size: 12px; font-weight: 500;
+  }
+  .ind-bullish { background: #3fb95022; color: #3fb950;
+                  border: 1px solid #3fb95044; }
+  .ind-bearish { background: #f8514922; color: #f85149;
+                  border: 1px solid #f8514944; }
+  .ind-neutral { background: #8b949e22; color: #8b949e;
+                  border: 1px solid #8b949e44; }
+  .ind-info { background: #58a6ff22; color: #58a6ff;
+               border: 1px solid #58a6ff44; }
+
+  .details {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4px 20px; margin-top: 10px;
+    font-size: 13px; color: #8b949e;
+  }
+  .details span { color: #e6edf3; }
+
+  .news-item {
+    padding: 10px 0; border-bottom: 1px solid #21262d;
+  }
+  .news-item:last-child { border-bottom: none; }
+  .news-title { color: #58a6ff; text-decoration: none;
+                font-weight: 500; }
+  .news-title:hover { text-decoration: underline; }
+  .news-source { font-size: 12px; color: #8b949e; }
+
+  .chart-link {
+    display: inline-block; margin-top: 10px;
+    padding: 6px 14px; border-radius: 8px;
+    background: #1f6feb22; border: 1px solid #1f6feb44;
+    color: #58a6ff; font-size: 12px; text-decoration: none;
+    transition: all 0.2s;
+  }
+  .chart-link:hover { background: #1f6feb44; }
+
+  .legend {
+    background: #161b22; border: 1px solid #30363d;
+    border-radius: 8px; padding: 16px; margin-top: 20px;
+    font-size: 13px; color: #8b949e; line-height: 1.8;
+  }
+
+  @media (max-width: 640px) {
+    .details { grid-template-columns: 1fr; }
+    .stock-header { flex-wrap: wrap; }
+  }
+</style>
+</head>
+<body>
+<h1>📊 Stock Watch</h1>
+<div class="subtitle">May 23, 2026 · 14:52 </div>
+
+<div class="nav">
+<a href="#US">US (18)</a>
+<a href="#HK">HK (9)</a>
+<a href="#ETF">ETF (5)</a>
+<a href="#news">News</a>
+</div>
+<div class="section" id="US">
+<div class="section-title">US Markets</div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">TSLA</span>
+    <span class="stock-name">Tesla, Inc.</span>
+    <span class="stock-price change-positive">$426.01 📈</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +1.95% · Prev: $417.85
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 62</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    
+  </div>
+  <div class="details">
+    <div>MA20: $<span>409.26</span>
+         (ABOVE)</div>
+    <div>BB: <span>68%_BAND</span>
+         (Width: 23.05%)</div>
+
+    <div>P/E: <span>383.7928</span></div>
+    <div>52W: <span>$273.21 — $498.83</span></div>
+    <div><a class="chart-link" href="TSLA_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">ETHA</span>
+    <span class="stock-name">iShares Ethereum Trust ETF</span>
+    <span class="stock-price change-negative">$15.57 ↘️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    -3.59% · Prev: $16.15
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-bullish">RSI Oversold</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    
+  </div>
+  <div class="details">
+    <div>MA20: $<span>17.0</span>
+         (BELOW)</div>
+    <div>BB: <span>BELOW_LOWER</span>
+         (Width: 16.2%)</div>
+
+    <div>52W: <span>$13.62 — $36.80</span></div>
+    <div><a class="chart-link" href="ETHA_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">HOOD</span>
+    <span class="stock-name">Robinhood Markets, Inc.</span>
+    <span class="stock-price change-negative">$73.64 📉</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    -3.00% · Prev: $75.92
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 45</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    <span class="indicator ind-bearish">Bearish Engulfing</span><span class="indicator ind-bearish">Bearish Dark Cloud</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>77.0</span>
+         (BELOW)</div>
+    <div>BB: <span>24%_BAND</span>
+         (Width: 16.53%)</div>
+
+    <div>P/E: <span>35.747574</span></div>
+    <div>52W: <span>$62.92 — $153.86</span></div>
+    <div><a class="chart-link" href="HOOD_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">BABA</span>
+    <span class="stock-name">Alibaba Group Holding Limited</span>
+    <span class="stock-price change-negative">$130.00 ↘️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    -1.12% · Prev: $131.47
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 47</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    
+  </div>
+  <div class="details">
+    <div>MA20: $<span>135.08</span>
+         (BELOW)</div>
+    <div>BB: <span>22%_BAND</span>
+         (Width: 13.35%)</div>
+
+    <div>P/E: <span>20.092737</span></div>
+    <div>52W: <span>$103.71 — $192.67</span></div>
+    <div><a class="chart-link" href="BABA_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">PDD</span>
+    <span class="stock-name">PDD Holdings Inc.</span>
+    <span class="stock-price change-negative">$94.52 ➡️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    -3.34% · Prev: $97.79
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 44</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: HIGH</span>
+    
+  </div>
+  <div class="details">
+    <div>MA20: $<span>97.92</span>
+         (BELOW)</div>
+    <div>BB: <span>9%_BAND</span>
+         (Width: 8.44%)</div>
+
+    <div>P/E: <span>9.744329</span></div>
+    <div>52W: <span>$92.57 — $139.41</span></div>
+    <div><a class="chart-link" href="PDD_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">COIN</span>
+    <span class="stock-name">Coinbase Global, Inc.</span>
+    <span class="stock-price change-negative">$184.99 ↘️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    -4.43% · Prev: $193.56
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 41</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    <span class="indicator ind-bearish">Bearish Engulfing</span><span class="indicator ind-bearish">Bearish Dark Cloud</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>196.53</span>
+         (BELOW)</div>
+    <div>BB: <span>17%_BAND</span>
+         (Width: 17.68%)</div>
+
+    <div>P/E: <span>68.01103</span></div>
+    <div>52W: <span>$139.36 — $444.65</span></div>
+    <div><a class="chart-link" href="COIN_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">META</span>
+    <span class="stock-name">Meta Platforms, Inc.</span>
+    <span class="stock-price change-positive">$610.26 ➡️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +0.47% · Prev: $607.38
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 50</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    
+  </div>
+  <div class="details">
+    <div>MA20: $<span>619.1</span>
+         (BELOW)</div>
+    <div>BB: <span>41%_BAND</span>
+         (Width: 15.39%)</div>
+
+    <div>P/E: <span>22.175146</span></div>
+    <div>52W: <span>$520.26 — $796.25</span></div>
+    <div><a class="chart-link" href="META_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">TSM</span>
+    <span class="stock-name">Taiwan Semiconductor Manufactur</span>
+    <span class="stock-price change-negative">$404.52 ↗️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    -0.65% · Prev: $407.15
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 51</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: LOW</span>
+    
+  </div>
+  <div class="details">
+    <div>MA20: $<span>402.59</span>
+         (ABOVE)</div>
+    <div>BB: <span>56%_BAND</span>
+         (Width: 8.11%)</div>
+
+    <div>P/E: <span>34.722748</span></div>
+    <div>52W: <span>$190.56 — $421.97</span></div>
+    <div><a class="chart-link" href="TSM_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">GOOG</span>
+    <span class="stock-name">Alphabet Inc.</span>
+    <span class="stock-price change-negative">$379.38 📉</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    -1.07% · Prev: $383.47
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 50</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: LOW</span>
+    
+  </div>
+  <div class="details">
+    <div>MA20: $<span>382.29</span>
+         (BELOW)</div>
+    <div>BB: <span>45%_BAND</span>
+         (Width: 16.85%)</div>
+
+    <div>P/E: <span>28.894136</span></div>
+    <div>52W: <span>$163.33 — $404.47</span></div>
+    <div><a class="chart-link" href="GOOG_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">NVDA</span>
+    <span class="stock-name">NVIDIA Corporation</span>
+    <span class="stock-price change-negative">$215.33 📉</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    -1.90% · Prev: $219.51
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 62</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    
+  </div>
+  <div class="details">
+    <div>MA20: $<span>214.75</span>
+         (ABOVE)</div>
+    <div>BB: <span>51%_BAND</span>
+         (Width: 19.64%)</div>
+
+    <div>P/E: <span>33.026073</span></div>
+    <div>52W: <span>$132.92 — $236.54</span></div>
+    <div><a class="chart-link" href="NVDA_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">ORCL</span>
+    <span class="stock-name">Oracle Corporation</span>
+    <span class="stock-price change-positive">$192.08 ↗️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +1.22% · Prev: $189.77
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 60</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: LOW</span>
+    <span class="indicator ind-neutral">Doji</span><span class="indicator ind-neutral">Spinning Top</span><span class="indicator ind-bullish">Three White Soldiers</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>184.16</span>
+         (ABOVE)</div>
+    <div>BB: <span>68%_BAND</span>
+         (Width: 24.24%)</div>
+
+    <div>P/E: <span>34.484737</span></div>
+    <div>52W: <span>$134.57 — $345.72</span></div>
+    <div><a class="chart-link" href="ORCL_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">QUBT</span>
+    <span class="stock-name">Quantum Computing Inc.</span>
+    <span class="stock-price change-positive">$12.31 📈</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +7.89% · Prev: $11.41
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 63</span>
+    <span class="indicator ind-bullish">MACD BULLISH</span>
+    <span class="indicator ind-info">Vol: EXTREME</span>
+    <span class="indicator ind-bullish">Three White Soldiers</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>10.02</span>
+         (ABOVE)</div>
+    <div>BB: <span>ABOVE_UPPER</span>
+         (Width: 44.93%)</div>
+
+    <div>52W: <span>$6.18 — $25.84</span></div>
+    <div><a class="chart-link" href="QUBT_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">COHR</span>
+    <span class="stock-name">Coherent Corp.</span>
+    <span class="stock-price change-negative">$377.57 📈</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    -0.11% · Prev: $378.00
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 61</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: LOW</span>
+    <span class="indicator ind-bearish">Bearish Harami</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>350.99</span>
+         (ABOVE)</div>
+    <div>BB: <span>71%_BAND</span>
+         (Width: 35.36%)</div>
+
+    <div>P/E: <span>178.94315</span></div>
+    <div>52W: <span>$73.66 — $413.00</span></div>
+    <div><a class="chart-link" href="COHR_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">RGTI</span>
+    <span class="stock-name">Rigetti Computing, Inc.</span>
+    <span class="stock-price change-positive">$26.42 📈</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +19.87% · Prev: $22.04
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 69</span>
+    <span class="indicator ind-bullish">MACD BULLISH</span>
+    <span class="indicator ind-info">Vol: EXTREME</span>
+    <span class="indicator ind-bullish">Three White Soldiers</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>18.54</span>
+         (ABOVE)</div>
+    <div>BB: <span>ABOVE_UPPER</span>
+         (Width: 52.3%)</div>
+
+    <div>52W: <span>$10.30 — $58.15</span></div>
+    <div><a class="chart-link" href="RGTI_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">AXTI</span>
+    <span class="stock-name">AXT Inc</span>
+    <span class="stock-price change-positive">$140.83 📈</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +16.37% · Prev: $121.02
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 65</span>
+    <span class="indicator ind-bullish">MACD BULLISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    
+  </div>
+  <div class="details">
+    <div>MA20: $<span>106.15</span>
+         (ABOVE)</div>
+    <div>BB: <span>93%_BAND</span>
+         (Width: 75.6%)</div>
+
+    <div>52W: <span>$1.45 — $141.37</span></div>
+    <div><a class="chart-link" href="AXTI_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">AAPL</span>
+    <span class="stock-name">Apple Inc.</span>
+    <span class="stock-price change-positive">$308.82 📈</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +1.26% · Prev: $304.99
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-bearish">RSI Overbought</span>
+    <span class="indicator ind-bullish">MACD BULLISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    <span class="indicator ind-bullish">Three White Soldiers</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>289.22</span>
+         (ABOVE)</div>
+    <div>BB: <span>88%_BAND</span>
+         (Width: 17.78%)</div>
+
+    <div>P/E: <span>37.432728</span></div>
+    <div>52W: <span>$195.07 — $311.40</span></div>
+    <div><a class="chart-link" href="AAPL_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">AMD</span>
+    <span class="stock-name">Advanced Micro Devices, Inc.</span>
+    <span class="stock-price change-positive">$467.51 📈</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +3.99% · Prev: $449.59
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-bearish">RSI Overbought</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    <span class="indicator ind-neutral">Spinning Top</span><span class="indicator ind-bearish">Bearish Harami</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>405.9</span>
+         (ABOVE)</div>
+    <div>BB: <span>81%_BAND</span>
+         (Width: 48.95%)</div>
+
+    <div>P/E: <span>156.35786</span></div>
+    <div>52W: <span>$108.62 — $481.41</span></div>
+    <div><a class="chart-link" href="AMD_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">LITE</span>
+    <span class="stock-name">Lumentum Holdings Inc.</span>
+    <span class="stock-price change-negative">$946.90 📈</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    -1.82% · Prev: $964.50
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 48</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: LOW</span>
+    <span class="indicator ind-bearish">Bearish Harami</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>933.8</span>
+         (ABOVE)</div>
+    <div>BB: <span>55%_BAND</span>
+         (Width: 28.42%)</div>
+
+    <div>P/E: <span>166.70775</span></div>
+    <div>52W: <span>$71.04 — $1,085.68</span></div>
+    <div><a class="chart-link" href="LITE_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+</div>
+<div class="section" id="HK">
+<div class="section-title">HK Markets</div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">0700.HK</span>
+    <span class="stock-name">TENCENT</span>
+    <span class="stock-price change-positive">$441.40 ↘️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +0.55% · Prev: $439.00
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 36</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    <span class="indicator ind-neutral">Long-Legged Doji</span><span class="indicator ind-neutral">Spinning Top</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>460.97</span>
+         (BELOW)</div>
+    <div>BB: <span>7%_BAND</span>
+         (Width: 9.97%)</div>
+
+    <div>P/E: <span>15.871988</span></div>
+    <div>52W: <span>$438.40 — $683.00</span></div>
+    <div><a class="chart-link" href="0700.HK_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">1810.HK</span>
+    <span class="stock-name">XIAOMI-W</span>
+    <span class="stock-price change-positive">$30.00 ↘️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +1.15% · Prev: $29.66
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 40</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    <span class="indicator ind-neutral">Spinning Top</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>30.75</span>
+         (BELOW)</div>
+    <div>BB: <span>26%_BAND</span>
+         (Width: 9.95%)</div>
+
+    <div>P/E: <span>16.666668</span></div>
+    <div>52W: <span>$28.80 — $61.45</span></div>
+    <div><a class="chart-link" href="1810.HK_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">0388.HK</span>
+    <span class="stock-name">HKEX</span>
+    <span class="stock-price change-positive">$409.20 ➡️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +0.44% · Prev: $407.40
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 42</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    
+  </div>
+  <div class="details">
+    <div>MA20: $<span>416.49</span>
+         (BELOW)</div>
+    <div>BB: <span>22%_BAND</span>
+         (Width: 6.36%)</div>
+
+    <div>P/E: <span>27.481531</span></div>
+    <div>52W: <span>$379.00 — $466.00</span></div>
+    <div><a class="chart-link" href="0388.HK_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">0005.HK</span>
+    <span class="stock-name">HSBC HOLDINGS</span>
+    <span class="stock-price change-positive">$143.90 📈</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +1.55% · Prev: $141.70
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 51</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    <span class="indicator ind-bullish">Bullish Harami</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>140.3</span>
+         (ABOVE)</div>
+    <div>BB: <span>98%_BAND</span>
+         (Width: 5.34%)</div>
+
+    <div>P/E: <span>15.179325</span></div>
+    <div>52W: <span>$90.90 — $148.00</span></div>
+    <div><a class="chart-link" href="0005.HK_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">9888.HK</span>
+    <span class="stock-name">BIDU-SW</span>
+    <span class="stock-price change-positive">$128.20 📉</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +1.34% · Prev: $126.50
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 55</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: LOW</span>
+    <span class="indicator ind-neutral">Long-Legged Doji</span><span class="indicator ind-neutral">Spinning Top</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>131.32</span>
+         (BELOW)</div>
+    <div>BB: <span>40%_BAND</span>
+         (Width: 24.35%)</div>
+
+    <div>52W: <span>$79.35 — $161.20</span></div>
+    <div><a class="chart-link" href="9888.HK_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">6166.HK</span>
+    <span class="stock-name">CIG</span>
+    <span class="stock-price change-positive">$142.70 📈</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +6.43% · Prev: $134.08
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 50</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: LOW</span>
+    <span class="indicator ind-bullish">Bullish Harami</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>138.01</span>
+         (ABOVE)</div>
+    <div>BB: <span>61%_BAND</span>
+         (Width: 31.27%)</div>
+
+    <div>P/E: <span>106.49253</span></div>
+    <div>52W: <span>$63.25 — $167.00</span></div>
+    <div><a class="chart-link" href="6166.HK_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">0285.HK</span>
+    <span class="stock-name">BYD ELECTRONIC</span>
+    <span class="stock-price change-positive">$26.30 ➡️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +0.77% · Prev: $26.10
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 44</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    <span class="indicator ind-neutral">Spinning Top</span><span class="indicator ind-bullish">Bullish Harami</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>27.28</span>
+         (BELOW)</div>
+    <div>BB: <span>24%_BAND</span>
+         (Width: 14.03%)</div>
+
+    <div>P/E: <span>14.611111</span></div>
+    <div>52W: <span>$24.20 — $46.70</span></div>
+    <div><a class="chart-link" href="0285.HK_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">2513.HK</span>
+    <span class="stock-name">KNOWLEDGE ATLAS</span>
+    <span class="stock-price change-positive">$1,282.00 📈</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +26.93% · Prev: $1,010.00
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 64</span>
+    <span class="indicator ind-bullish">MACD BULLISH</span>
+    <span class="indicator ind-info">Vol: EXTREME</span>
+    
+  </div>
+  <div class="details">
+    <div>MA20: $<span>978.65</span>
+         (ABOVE)</div>
+    <div>BB: <span>ABOVE_UPPER</span>
+         (Width: 49.99%)</div>
+
+    <div>52W: <span>$116.10 — $1,341.00</span></div>
+    <div><a class="chart-link" href="2513.HK_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">3750.HK</span>
+    <span class="stock-name">CATL</span>
+    <span class="stock-price change-positive">$686.00 ↗️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +1.86% · Prev: $673.50
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 68</span>
+    <span class="indicator ind-bullish">MACD BULLISH</span>
+    <span class="indicator ind-info">Vol: LOW</span>
+    <span class="indicator ind-neutral">Spinning Top</span><span class="indicator ind-bullish">Three White Soldiers</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>660.55</span>
+         (ABOVE)</div>
+    <div>BB: <span>78%_BAND</span>
+         (Width: 13.61%)</div>
+
+    <div>P/E: <span>34.010906</span></div>
+    <div>52W: <span>$295.60 — $745.00</span></div>
+    <div><a class="chart-link" href="3750.HK_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+</div>
+<div class="section" id="ETF">
+<div class="section-title">ETF Markets</div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">GLD</span>
+    <span class="stock-name">SPDR Gold Shares</span>
+    <span class="stock-price change-negative">$413.82 ↘️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    -0.76% · Prev: $416.99
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 49</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    <span class="indicator ind-bearish">Bearish Harami</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>423.31</span>
+         (BELOW)</div>
+    <div>BB: <span>18%_BAND</span>
+         (Width: 7.09%)</div>
+
+    <div>52W: <span>$299.89 — $509.70</span></div>
+    <div><a class="chart-link" href="GLD_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">COPX</span>
+    <span class="stock-name">Global X Copper Miners ETF</span>
+    <span class="stock-price change-positive">$83.35 ↗️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +0.40% · Prev: $83.02
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 60</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: LOW</span>
+    <span class="indicator ind-neutral">Doji</span><span class="indicator ind-neutral">Long-Legged Doji</span><span class="indicator ind-neutral">Spinning Top</span><span class="indicator ind-bearish">Bearish Harami</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>82.82</span>
+         (ABOVE)</div>
+    <div>BB: <span>53%_BAND</span>
+         (Width: 21.13%)</div>
+
+    <div>P/E: <span>22.032387</span></div>
+    <div>52W: <span>$40.55 — $99.99</span></div>
+    <div><a class="chart-link" href="COPX_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">EWJ</span>
+    <span class="stock-name">iShares MSCI Japan Index Fund</span>
+    <span class="stock-price change-positive">$91.61 ➡️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +0.26% · Prev: $91.37
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-neutral">RSI 66</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: LOW</span>
+    <span class="indicator ind-bearish">Shooting Star</span><span class="indicator ind-bullish">Three White Soldiers</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>90.38</span>
+         (ABOVE)</div>
+    <div>BB: <span>66%_BAND</span>
+         (Width: 8.26%)</div>
+
+    <div>P/E: <span>18.755392</span></div>
+    <div>52W: <span>$71.09 — $94.28</span></div>
+    <div><a class="chart-link" href="EWJ_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">SPY</span>
+    <span class="stock-name">State Street SPDR S&P 500 ETF T</span>
+    <span class="stock-price change-positive">$745.64 ➡️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +0.39% · Prev: $742.72
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-bearish">RSI Overbought</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    <span class="indicator ind-neutral">Spinning Top</span><span class="indicator ind-bearish">Bearish Harami</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>731.58</span>
+         (ABOVE)</div>
+    <div>BB: <span>80%_BAND</span>
+         (Width: 6.47%)</div>
+
+    <div>P/E: <span>28.011396</span></div>
+    <div>52W: <span>$578.43 — $749.53</span></div>
+    <div><a class="chart-link" href="SPY_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+
+<div class="stock-card">
+  <div class="stock-header">
+    <span class="stock-ticker">QQQ</span>
+    <span class="stock-name">Invesco QQQ Trust, Series 1</span>
+    <span class="stock-price change-positive">$717.54 ↗️</span>
+  </div>
+  <div style="font-size:13px;color:#8b949e;">
+    +0.42% · Prev: $714.51
+  </div>
+  <div class="indicators">
+    <span class="indicator ind-bearish">RSI Overbought</span>
+    <span class="indicator ind-bearish">MACD BEARISH</span>
+    <span class="indicator ind-info">Vol: NORMAL</span>
+    <span class="indicator ind-neutral">Doji</span><span class="indicator ind-neutral">Spinning Top</span><span class="indicator ind-bearish">Bearish Harami</span>
+  </div>
+  <div class="details">
+    <div>MA20: $<span>694.91</span>
+         (ABOVE)</div>
+    <div>BB: <span>77%_BAND</span>
+         (Width: 12.27%)</div>
+
+    <div>P/E: <span>35.002605</span></div>
+    <div>52W: <span>$511.93 — $722.12</span></div>
+    <div><a class="chart-link" href="QQQ_20260523.html">📈 View Candlestick Chart →</a></div>
+  </div></div>
+</div>
+
+<div class="section" id="news">
+<div class="section-title">📰 Market News</div>
+<div class="stock-card">
+
+
+  <div class="news-item">
+    <a class="news-title" href="https://www.marketwatch.com/story/worried-about-private-credit-stay-away-from-this-even-riskier-investment-right-now-bfb79b43?mod=mw_rss_topstories" target="_blank">Worried about private credit? Stay away from this even riskier investment right now.</a>
+    <div class="news-source">MarketWatch</div>
+  </div>
+
+  <div class="news-item">
+    <a class="news-title" href="https://www.bloomberg.com/news/videos/2026-05-23/navigating-higher-food-costs-as-burger-season-begins-video" target="_blank">Restaurants Navigate Higher Food Costs as Burger Season Begins</a>
+    <div class="news-source">Bloomberg</div>
+  </div>
+
+  <div class="news-item">
+    <a class="news-title" href="https://www.ft.com/content/0f6f9962-c6c4-4c75-bba2-8b103edfbc85" target="_blank">US and Iran close to extending ceasefire by 60 days, say mediators</a>
+    <div class="news-source">FT</div>
+  </div>
+
+  <div class="news-item">
+    <a class="news-title" href="https://www.bloomberg.com/news/videos/2026-05-23/the-surprising-joys-of-a-crowded-hiking-trail-video" target="_blank">The Surprising Joys of a Crowded Hiking Trail</a>
+    <div class="news-source">Bloomberg</div>
+  </div>
+
+  <div class="news-item">
+    <a class="news-title" href="https://www.bloomberg.com/news/articles/2026-05-23/france-bars-israel-minister-ben-gvir-over-treatment-of-activists" target="_blank">France Bars Israel Minister Ben Gvir Over Treatment of Activists</a>
+    <div class="news-source">Bloomberg</div>
+  </div>
+
+  <div class="news-item">
+    <a class="news-title" href="https://www.bloomberg.com/news/videos/2026-05-23/trump-s-3-711-trades-point-to-multiple-strategies-video" target="_blank">Trump’s 3,711 Trades Point to Multiple Stock-Market Strategies</a>
+    <div class="news-source">Bloomberg</div>
+  </div>
+
+  <div class="news-item">
+    <a class="news-title" href="https://www.cnbc.com/2026/05/23/summer-travel-gas-airfare.html" target="_blank">Spirit's collapse, high fuel prices test limits of summer vacation spending</a>
+    <div class="news-source">CNBC Top News</div>
+  </div>
+
+  <div class="news-item">
+    <a class="news-title" href="https://www.marketwatch.com/story/the-bond-market-just-flipped-the-script-on-investors-wall-street-is-acting-like-nothings-wrong-f321cc5b?mod=mw_rss_topstories" target="_blank">The bond market just flipped the script on investors — Wall Street is acting like nothing’s wrong</a>
+    <div class="news-source">MarketWatch</div>
+  </div>
+
+  <div class="news-item">
+    <a class="news-title" href="https://www.bloomberg.com/news/articles/2026-05-23/warsh-s-fed-regime-change-may-require-patience-consensus" target="_blank">Warsh’s Fed ‘Regime Change’ May Require Patience, Consensus</a>
+    <div class="news-source">Bloomberg</div>
+  </div>
+
+  <div class="news-item">
+    <a class="news-title" href="https://www.bloomberg.com/news/videos/2026-05-23/will-the-dollar-remain-king-in-a-cashless-society-video" target="_blank">Will the Dollar Remain King in a Cashless Society?</a>
+    <div class="news-source">Bloomberg</div>
+  </div>
+</div></div><div class="section"><div class="section-title">🎯 Ticker Mentions</div>
+<div class="stock-card"><strong>META</strong>
+
+  <div class="news-item">
+    <a class="news-title" href="https://www.bbc.com/news/articles/cgepze483pqo?at_medium=RSS&at_campaign=rss" target="_blank">Meta settles social media addiction case with US school district</a>
+    <div class="news-source">BBC Business</div>
+  </div>
+</div>
+
+</div>
+<div class="legend">
+  <strong>Legend</strong><br>
+  🟢 RSI <30 = Oversold (potential buy) · 🔴 RSI >70 = Overbought (potential sell)<br>
+  MACD BULLISH = MACD line above signal line (upward momentum)<br>
+  BB Width = Volatility indicator (wider = more volatile)<br>
+  Candle patterns indicate short-term price action signals<br>
+  Open charts in browser for full interactive candlestick view
+</div>
+</body></html>

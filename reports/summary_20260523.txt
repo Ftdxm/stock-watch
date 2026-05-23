@@ -1,0 +1,126 @@
+
+───────────────────────────────────────────────────────
+  US MARKETS
+───────────────────────────────────────────────────────
+  TSLA    $426.01  📈 +1.95% RSI: 61.5 MACD:BEARISH  Vol:NORMAL 
+          MA20: $409.26    BB Width: 23.1%
+          P/E: 383.8   Market Cap: $1.6T
+  ETHA    $15.57   ↘️ -3.59% RSI: 24.5 MACD:BEARISH  Vol:NORMAL 
+          MA20: $17.00     BB Width: 16.2%
+  HOOD    $73.64   📉 -3.00% RSI: 44.9 MACD:BEARISH  Vol:NORMAL 
+          Candle: 🔴 Bearish Engulfing
+          MA20: $77.00     BB Width: 16.5%
+          P/E: 35.7    Market Cap: $66.3B
+  BABA    $130.00  ↘️ -1.12% RSI: 46.7 MACD:BEARISH  Vol:NORMAL 
+          MA20: $135.08    BB Width: 13.3%
+          P/E: 20.1    Market Cap: $311.9B
+  PDD     $94.52   ➡️ -3.34% RSI: 44.4 MACD:BEARISH  Vol:HIGH   
+          MA20: $97.92     BB Width: 8.4%
+          P/E: 9.7     Market Cap: $134.5B
+  COIN    $184.99  ↘️ -4.43% RSI: 40.9 MACD:BEARISH  Vol:NORMAL 
+          Candle: 🔴 Bearish Engulfing
+          MA20: $196.53    BB Width: 17.7%
+          P/E: 68.0    Market Cap: $48.7B
+  META    $610.26  ➡️ +0.47% RSI: 49.9 MACD:BEARISH  Vol:NORMAL 
+          Candle: 🟢 Three White Soldiers
+          MA20: $619.10    BB Width: 15.4%
+          P/E: 22.2    Market Cap: $1.5T
+  TSM     $404.52  ↗️ -0.65% RSI: 51.2 MACD:BEARISH  Vol:LOW    
+          MA20: $402.59    BB Width: 8.1%
+          P/E: 34.7    Market Cap: $2.1T
+  GOOG    $379.38  📉 -1.07% RSI: 49.8 MACD:BEARISH  Vol:LOW    
+          MA20: $382.29    BB Width: 16.9%
+          P/E: 28.9    Market Cap: $4.6T
+  NVDA    $215.33  📉 -1.90% RSI: 62.5 MACD:BEARISH  Vol:NORMAL 
+          MA20: $214.75    BB Width: 19.6%
+          P/E: 33.0    Market Cap: $5.2T
+  ORCL    $192.08  ↗️ +1.22% RSI: 60.1 MACD:BEARISH  Vol:LOW    
+          Candle: ⚪ Doji, 🟢 Three White Soldiers, ⚪ Spinning Top
+          MA20: $184.16    BB Width: 24.2%
+          P/E: 34.5    Market Cap: $552.4B
+  QUBT    $12.31   📈 +7.89% RSI: 62.7 MACD:BULLISH  Vol:EXTREME
+          Candle: 🟢 Three White Soldiers
+          MA20: $10.02     BB Width: 44.9%
+  COHR    $377.57  📈 -0.11% RSI: 61.2 MACD:BEARISH  Vol:LOW    
+          Candle: 🔴 Bearish Harami
+          MA20: $350.99    BB Width: 35.4%
+          P/E: 178.9   Market Cap: $73.9B
+  RGTI    $26.42   📈 +19.87% RSI: 68.9 MACD:BULLISH  Vol:EXTREME
+          Candle: 🟢 Three White Soldiers
+          MA20: $18.54     BB Width: 52.3%
+  AXTI    $140.83  📈 +16.37% RSI: 65.2 MACD:BULLISH  Vol:NORMAL 
+          MA20: $106.15    BB Width: 75.6%
+  AAPL    $308.82  📈 +1.26% RSI: 91.1 MACD:BULLISH  Vol:NORMAL 
+          Candle: 🟢 Three White Soldiers
+          MA20: $289.22    BB Width: 17.8%
+          P/E: 37.4    Market Cap: $4.5T
+  AMD     $467.51  📈 +3.99% RSI: 75.2 MACD:BEARISH  Vol:NORMAL 
+          Candle: 🔴 Bearish Harami, ⚪ Spinning Top
+          MA20: $405.90    BB Width: 49.0%
+          P/E: 156.4   Market Cap: $762.3B
+  LITE    $946.90  📈 -1.82% RSI: 47.8 MACD:BEARISH  Vol:LOW    
+          Candle: 🔴 Bearish Harami
+          MA20: $933.80    BB Width: 28.4%
+          P/E: 166.7   Market Cap: $73.7B
+
+───────────────────────────────────────────────────────
+  HK MARKETS
+───────────────────────────────────────────────────────
+  0700.HK $441.40  ↘️ +0.55% RSI: 36.2 MACD:BEARISH  Vol:NORMAL 
+          Candle: ⚪ Long-Legged Doji, ⚪ Spinning Top
+          MA20: $460.97    BB Width: 10.0%
+          P/E: 15.9    Market Cap: $4.0T
+  1810.HK $30.00   ↘️ +1.15% RSI: 39.8 MACD:BEARISH  Vol:NORMAL 
+          Candle: ⚪ Spinning Top
+          MA20: $30.75     BB Width: 9.9%
+          P/E: 16.7    Market Cap: $774.2B
+  0388.HK $409.20  ➡️ +0.44% RSI: 42.4 MACD:BEARISH  Vol:NORMAL 
+          MA20: $416.49    BB Width: 6.4%
+          P/E: 27.5    Market Cap: $517.2B
+  0005.HK $143.90  📈 +1.55% RSI: 50.8 MACD:BEARISH  Vol:NORMAL 
+          Candle: 🟢 Bullish Harami
+          MA20: $140.30    BB Width: 5.3%
+          P/E: 15.2    Market Cap: $2.5T
+  9888.HK $128.20  📉 +1.34% RSI: 55.0 MACD:BEARISH  Vol:LOW    
+          Candle: ⚪ Long-Legged Doji, ⚪ Spinning Top
+          MA20: $131.32    BB Width: 24.4%
+  6166.HK $142.70  📈 +6.43% RSI: 50.5 MACD:BEARISH  Vol:LOW    
+          Candle: 🟢 Bullish Harami
+          MA20: $138.01    BB Width: 31.3%
+          P/E: 106.5   Market Cap: $50.3B
+  0285.HK $26.30   ➡️ +0.77% RSI: 44.3 MACD:BEARISH  Vol:NORMAL 
+          Candle: 🟢 Bullish Harami, ⚪ Spinning Top
+          MA20: $27.28     BB Width: 14.0%
+          P/E: 14.6    Market Cap: $59.1B
+  2513.HK $1282.00 📈 +26.93% RSI: 63.5 MACD:BULLISH  Vol:EXTREME
+          MA20: $978.65    BB Width: 50.0%
+  3750.HK $686.00  ↗️ +1.86% RSI: 67.6 MACD:BULLISH  Vol:LOW    
+          Candle: 🟢 Three White Soldiers, ⚪ Spinning Top
+          MA20: $660.55    BB Width: 13.6%
+          P/E: 34.0    Market Cap: $3.2T
+
+───────────────────────────────────────────────────────
+  ETF MARKETS
+───────────────────────────────────────────────────────
+  GLD     $413.82  ↘️ -0.76% RSI: 49.2 MACD:BEARISH  Vol:NORMAL 
+          Candle: 🔴 Bearish Harami
+          MA20: $423.31    BB Width: 7.1%
+  COPX    $83.35   ↗️ +0.40% RSI: 59.9 MACD:BEARISH  Vol:LOW    
+          Candle: ⚪ Doji, ⚪ Long-Legged Doji, 🔴 Bearish Harami, ⚪ Spinning Top
+          MA20: $82.82     BB Width: 21.1%
+          P/E: 22.0    Market Cap: $None
+  EWJ     $91.61   ➡️ +0.26% RSI: 66.1 MACD:BEARISH  Vol:LOW    
+          Candle: 🔴 Shooting Star, 🟢 Three White Soldiers
+          MA20: $90.38     BB Width: 8.3%
+          P/E: 18.8    Market Cap: $None
+  SPY     $745.64  ➡️ +0.39% RSI: 71.8 MACD:BEARISH  Vol:NORMAL 
+          Candle: 🔴 Bearish Harami, ⚪ Spinning Top
+          MA20: $731.58    BB Width: 6.5%
+          P/E: 28.0    Market Cap: $None
+  QQQ     $717.54  ↗️ +0.42% RSI: 73.5 MACD:BEARISH  Vol:NORMAL 
+          Candle: ⚪ Doji, 🔴 Bearish Harami, ⚪ Spinning Top
+          MA20: $694.91    BB Width: 12.3%
+          P/E: 35.0    Market Cap: $None
+
+───────────────────────────────────────────────────────
+  Report: 2026-05-23 15:13
